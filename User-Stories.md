@@ -1,4 +1,3 @@
-# Required user stories: 
 ## As a level 1 participant I should be able to: 
 1. Choose to participate in a particular project.
 2. Know if I was rejected in a certain selection phase of a project.
